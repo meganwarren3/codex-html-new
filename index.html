@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Aintree Menu</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h2> Aintree Food & Wine Co. </h2>
+            <a href="#menu"> menu </a>
+            <a href="#order"> order here</a>
+        </nav>
+    </header>
+        <main>
+            <!-- menu section -->
+            <section id="menu">
+                <article id="item" class id="burrata">
+                    <img src="images/burrata.jpg" alt="burrata">
+                    <h3> fresh burrata </h3> 
+                    <p class="price"> <i> $20.00 </i></p>
+                    <p> locally sourced burrata served with fresh tomatoes, rocket, balsamic glaze and toast </p>
+                </article>
+                <article id="item" class id="sandwich">
+                    <img src="images/sandwich.jpg" alt="sandwich">
+                    <h3> club sandwich  </h3>
+                    <p class="price"> <i> $22.00 </i></p>
+                    <p> crispy cibatta bread, crispy bacon, zesty pesto & fresh greens </p>
+                </article>
+                <article id="item" class id="frenchToast">
+                    <img src="images/frenchToast.jpg" alt="french toast">
+                    <h3> french toast </h3>
+                    <p class="price"> <i> $16.00 </i></p>
+                    <p> fluffy toast, smothered in maple syrup and mixed berries, topped with icing sugar </p>
+                </article>
+            </section>
+            <br><br><br><hr><br>
+
+            <!-- form for placing order -->
+            <section id="order">
+                <h2> place your order</h2><br><br>
+                <form>
+                 <!-- burrata section -->
+                  <div class="burrataForm">
+                    <label> burrata </label> <input type="number" min="0" max="10">
+                        <label> no glaze </label> <input type="checkbox">
+                        <label> no tomato </label> <input type="checkbox">
+                        <label> no toast </label> <input type="checkbox"><br><br>
+                        <label> any special requests? </label> <input type="textarea">
+                        </div><br><br>
+
+                     <!-- sandwich section -->
+                      <div class="sandwichForm">
+                    <label> sandwich </label> <input type="number" min="0" max="10">
+                         <label> no bacon </label> <input type="checkbox">
+                         <label> no pesto </label> <input type="checkbox">
+                         <label> gluten free </label> <input type="checkbox"><br><br>
+                         <label> any special requests? </label> <input type="textarea">
+                        </div><br><br>
+
+                     <!-- french toast section -->
+                      <div class="frecnhForm">
+                    <label> french toast </label> <input type="number" min="0" max="10">
+                         <label> no syrup </label> <input type="checkbox">
+                         <label> no berries </label> <input type="checkbox">
+                         <label> no icing sugar </label> <input type="checkbox"><br><br>
+                         <label> any special requests? </label> <input type="textarea">
+                         </div><br><br>
+
+                         <!-- submit form -->
+                        <input type="submit" value="go to checkout" id="submit">
+                </form>
+            </section>
+        </main>
+</body>
+    <footer>
+        <img id="footer-img" src="images/aintreeLogo.svg" alt="aintree logo">
+        <p> made with love by meganwarren323503</p>
+    </footer>
+</html>
